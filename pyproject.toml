@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "god-above-all-councils"
+version = "0.1.0a1"
+description = "Local decision-support workflow and optional MCP stdio adapter"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp==1.29.0"]
+
+[project.scripts]
+council-mcp = "council.server:main"
+
+[tool.setuptools.packages.find]
+include = ["council"]
+namespaces = false
